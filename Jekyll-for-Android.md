@@ -13,13 +13,14 @@ The application uses:
 	- Category
 	- Tags
 	- Content (of course)
-- Markdown Preview (using [bypass](http://uncodin.github.io/bypass/))
+- Markdown Preview(alpha)
 - If not published the post stays as a draft
 
 ##To be done:
 
 - View posts
 - Delete posts
+- Create blog
 
 #To compile
 
