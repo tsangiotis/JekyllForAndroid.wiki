@@ -5,6 +5,8 @@ The application uses:
 - [GitHub API](https://developer.github.com/) through [egit](https://github.com/eclipse/egit-github/tree/master/org.eclipse.egit.github.core).
 - [bypass](http://uncodin.github.io/bypass/) library for previewing Markdown.
 
+_[Compilation instructions](Compilation instructions)..._
+
 ##Features:
 
 - One time GitHub Login
@@ -22,11 +24,7 @@ The application uses:
 - Delete posts
 - Create blog
 
-#To compile
-
-Download [ADT Bundle](http://developer.android.com/sdk/index.html) and [NDK Plugin](http://developer.android.com/tools/sdk/ndk/index.html) and Import the Project.
-
-#Download:
+##Download:
 
 Download the `.apk` file [here](http://cl.ly/1l0j1M3W2E0D).
 
