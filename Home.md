@@ -5,7 +5,7 @@ The application uses:
 - [GitHub API](https://developer.github.com/) through [egit](https://github.com/eclipse/egit-github/tree/master/org.eclipse.egit.github.core).
 - [bypass](http://uncodin.github.io/bypass/) library for previewing Markdown.
 
-_[Compilation instructions](Compilation instructions)..._
+_[Compilation instructions...](Compilation instructions)_
 
 ##Features:
 
